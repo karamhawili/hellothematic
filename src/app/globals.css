@@ -1,10 +1,16 @@
 :root {
-  --background: #ffffff;
-  --text-primary: #000000;
+  --background: #f1f1f1;
+  --surface: #ffffff;
+  --primary: #9357e8;
+  --primary-hover: #8643e5;
+  --secondary: #11111e;
+  --text-primary: #11111e;
+  --text-secondary: #666670;
 }
 
 html {
   height: 100%;
+  font-size: 10px;
 }
 
 html,
