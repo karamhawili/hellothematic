@@ -7,8 +7,13 @@ import Button from "../Button/Button";
 import { useState } from "react";
 import { usePathname } from "next/navigation";
 import { navLinks } from "./navLinks";
+import { User } from "@/app/api/user";
 
-export default function Nav() {
+interface NavProps {
+  user: User | null;
+}
+
+export default function Nav({ user }: NavProps) {
   const [query, setQuery] = useState("");
   const pathname = usePathname();
 
@@ -44,11 +49,15 @@ export default function Nav() {
             </Link>
           );
         })}
+        <div className={styles.points}>
+          <span className="material-symbols-outlined fill">kid_star</span>
+          {user?.points || 0} Points
+        </div>
         <div className={styles.notifications}>
           <span className="material-symbols-outlined">notifications</span>
         </div>
         <div className={styles.profileMenu}>
-          <img src="" alt="" />
+          <img src={user?.profile_image_url} alt="User Image" />
         </div>
       </div>
     </nav>
