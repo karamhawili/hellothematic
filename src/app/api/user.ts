@@ -1,7 +1,45 @@
 import { request } from "./api";
+import { Song } from "./songs";
 
 export async function getUser(): Promise<User> {
   return request("/account");
+}
+
+export async function getPlaylists(id: string): Promise<Playlist[]> {
+  const data = await request<Playlists>(`/users/${id}/playlists`);
+  return data.items;
+}
+
+interface Playlists {
+  items: Playlist[];
+  current_count: number;
+  total: number;
+  limit: number;
+  offset: number;
+}
+
+export interface Playlist {
+  id: number;
+  name: string;
+  description: string;
+  public: boolean;
+  stack_rank: null;
+  project_songs_count: number;
+  project_type: string;
+  created_at: Date;
+  updated_at: Date;
+  created_at_formatted: string;
+  updated_at_formatted: string;
+  class_name: string;
+  deleted: boolean;
+  featured: boolean;
+  art_file_url: string;
+  thumbnail_art_file_url: string;
+  user: User;
+  pickups: any[];
+  songs: Song[];
+  themes: any[];
+  saved: boolean;
 }
 
 export interface User {

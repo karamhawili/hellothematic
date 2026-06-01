@@ -14,6 +14,13 @@
   padding-top: 8.2rem;
 }
 
+@media screen and (max-width: 1200px) {
+  .main {
+    padding-inline: 2.4rem;
+    padding-bottom: 6rem;
+  }
+}
+
 .title {
   align-items: center;
   display: flex;
@@ -41,5 +48,25 @@
 
   .sideContent {
     width: 51rem;
+  }
+}
+
+@media screen and (max-width: 910px) {
+  .image {
+    display: none;
+  }
+
+  .page .title {
+    margin-block: 1.6rem;
+    font-size: 1.92rem;
+  }
+
+  .content {
+    flex-direction: column;
+  }
+
+  .content .sideContent {
+    width: unset;
+    flex: 1;
   }
 }

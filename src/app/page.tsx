@@ -9,6 +9,7 @@ import Image from "next/image";
 import Card from "./components/Card/Card";
 import WeeklyMatches from "./sections/WeeklyMatches/WeeklyMatches";
 import Perks from "./sections/Perks/Perks";
+import PlaylistsForYou from "./sections/PlaylistsForYou/PlaylistsForYou";
 
 export default function Home() {
   const {
@@ -28,6 +29,7 @@ export default function Home() {
             height={104.3}
             src="/made-for-you.png"
             alt="3D Star"
+            className={styles.image}
           />
           <span>{user?.profile_name}</span>
         </h1>

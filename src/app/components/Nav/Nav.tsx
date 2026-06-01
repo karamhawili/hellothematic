@@ -23,7 +23,12 @@ export default function Nav({ user }: NavProps) {
         <Link href="/" className={styles.name}>
           <Logo width="15.2rem" />
         </Link>
-        <Button label="Upgrade Plan" size="lg" />
+        <span className={styles.upgradeButton}>
+          <Button label="Upgrade Plan" size="lg" />
+        </span>
+        <span className={styles.menuButton}>
+          <span className="material-symbols-outlined">menu</span>
+        </span>
         <div className={styles.inputWrapper}>
           <input
             className={styles.input}
@@ -32,7 +37,7 @@ export default function Nav({ user }: NavProps) {
             value={query}
           />
           <div className={styles.line}></div>
-          <Link href={"./discover"}>
+          <Link href={"/discover"}>
             <span className="material-symbols-outlined">explore</span>
           </Link>
         </div>

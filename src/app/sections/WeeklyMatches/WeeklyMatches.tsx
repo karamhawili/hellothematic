@@ -7,17 +7,6 @@ import styles from "./WeeklyMatches.module.css";
 export default function WeeklyMatches() {
   const { data: matches, loading, error } = useFetch(getWeeklyMatches);
 
-  console.log(loading, matches);
-
-  const print = () => {
-    new Array(5)
-      .fill(0)
-      .map((_, index) =>
-        console.log("<SongItem key={index} loading={loading} />"),
-      );
-  };
-
-  print();
   return (
     <Card
       title="Weekly Matches Just for You"

@@ -63,3 +63,33 @@
   font-size: 1.4rem;
   font-weight: 500;
 }
+
+@media screen and (max-width: 1200px) {
+  .main {
+    padding: 12rem 0 1.8rem;
+  }
+
+  .top,
+  .bottom {
+    padding-inline: 2.4rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .top {
+    flex-direction: column;
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      align-items: unset;
+      justify-content: unset;
+      flex-wrap: wrap;
+    }
+
+    .right {
+      display: flex;
+      align-items: flex-start;
+    }
+  }
+}
