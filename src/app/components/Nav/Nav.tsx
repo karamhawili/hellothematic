@@ -6,34 +6,11 @@ import Logo from "../Logo/Logo";
 import Button from "../Button/Button";
 import { useState } from "react";
 import { usePathname } from "next/navigation";
-
-const links: Array<{
-  id: string;
-  label: string;
-  to: string;
-}> = [
-  {
-    id: "for-you",
-    label: "For You",
-    to: "/",
-  },
-  {
-    id: "songs",
-    label: "Songs",
-    to: "/discover/songs",
-  },
-  {
-    id: "playlists",
-    label: "Playlists",
-    to: "/playlists/all",
-  },
-];
+import { navLinks } from "./navLinks";
 
 export default function Nav() {
   const [query, setQuery] = useState("");
   const pathname = usePathname();
-
-  console.log(pathname);
 
   return (
     <nav className={styles.nav}>
@@ -54,7 +31,7 @@ export default function Nav() {
         </div>
       </div>
       <div className={styles.right}>
-        {links.map((link) => {
+        {navLinks.map((link) => {
           const isActive = pathname.startsWith(link.to);
 
           return (
