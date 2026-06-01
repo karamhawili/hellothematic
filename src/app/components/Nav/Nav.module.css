@@ -6,6 +6,10 @@
   height: 8.2rem;
   padding-inline: 5.5rem;
   box-shadow: 1px 1px 4px #000000e6;
+  position: fixed;
+  top: 0;
+  inset-inline-start: 0;
+  inset-inline-end: 0;
 }
 
 .left {
@@ -48,6 +52,10 @@
     height: 100%;
     border: 0.5px solid var(--text-secondary);
   }
+
+  a {
+    display: inline-flex;
+  }
 }
 
 .right {
@@ -76,6 +84,7 @@
   border: 1px solid var(--tertiary);
   background-color: var(--primary);
   overflow: hidden;
+  cursor: pointer;
 
   img {
     width: 100%;
@@ -87,6 +96,7 @@
 .notifications {
   color: white;
   opacity: 0.85;
+  cursor: pointer;
 
   span {
     font-size: 2.8rem;

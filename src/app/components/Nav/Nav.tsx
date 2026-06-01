@@ -32,7 +32,9 @@ export default function Nav({ user }: NavProps) {
             value={query}
           />
           <div className={styles.line}></div>
-          <span className="material-symbols-outlined">explore</span>
+          <Link href={"./discover"}>
+            <span className="material-symbols-outlined">explore</span>
+          </Link>
         </div>
       </div>
       <div className={styles.right}>

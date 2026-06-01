@@ -5,5 +5,41 @@
 
 .main {
   background-color: var(--background);
-  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+  max-width: 168rem;
+  padding: 0 5.55rem 11rem;
+  width: 100%;
+  padding-top: 8.2rem;
+}
+
+.title {
+  align-items: center;
+  display: flex;
+  font-size: 3.92rem;
+  font-weight: 800;
+  gap: 0.9rem;
+  line-height: 4.83rem;
+  margin: 0;
+}
+
+.content {
+  display: flex;
+  gap: 1.9rem;
+
+  .mainContent,
+  .sideContent {
+    display: flex;
+    flex-direction: column;
+    gap: 1.9rem;
+  }
+
+  .mainContent {
+    flex: 1;
+  }
+
+  .sideContent {
+    width: 51rem;
+  }
 }

@@ -5,6 +5,10 @@ import Nav from "./components/Nav/Nav";
 import Footer from "./components/Footer/Footer";
 import { useFetch } from "./hooks/useFetch";
 import { getUser } from "./api/user";
+import Image from "next/image";
+import Card from "./components/Card/Card";
+import WeeklyMatches from "./sections/WeeklyMatches/WeeklyMatches";
+import Perks from "./sections/Perks/Perks";
 
 export default function Home() {
   const {
@@ -16,7 +20,26 @@ export default function Home() {
   return (
     <div className={styles.page}>
       <Nav user={user} />
-      <main className={styles.main}></main>
+      <main className={styles.main}>
+        <h1 className={styles.title}>
+          <span>Made for</span>
+          <Image
+            width={94.5}
+            height={104.3}
+            src="/made-for-you.png"
+            alt="3D Star"
+          />
+          <span>{user?.profile_name}</span>
+        </h1>
+        <div className={styles.content}>
+          <div className={styles.mainContent}>
+            <WeeklyMatches />
+          </div>
+          <div className={styles.sideContent}>
+            <Perks />
+          </div>
+        </div>
+      </main>
       <Footer />
     </div>
   );

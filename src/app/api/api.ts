@@ -1,7 +1,5 @@
 const BASE_URL = "https://staging-api-2.hellothematic.com/api/v2";
 
-console.log(process.env);
-
 async function request<T>(endpoint: string): Promise<T> {
   const res = await fetch(`${BASE_URL}${endpoint}`, {
     headers: {
