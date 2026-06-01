@@ -12,4 +12,59 @@
   display: flex;
   align-items: center;
   gap: 4rem;
+  flex: 1;
+}
+
+.inputWrapper {
+  height: 4.8rem;
+  border-radius: 2.5rem;
+  border: 1px solid var(--text-secondary);
+  padding: 0.8rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  font-size: 1.4rem;
+  color: var(--text-secondary);
+
+  &:hover,
+  &:focus-within {
+    border-color: #9999a0;
+
+    input {
+      color: white;
+    }
+  }
+
+  .input {
+    background-color: unset;
+    border: unset;
+    outline: none;
+    color: inherit;
+    font: inherit;
+    height: 100%;
+  }
+
+  .line {
+    height: 100%;
+    border: 0.5px solid var(--text-secondary);
+  }
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex: 1;
+  gap: 2rem;
+}
+
+.navLink {
+  color: white;
+  font-size: 1.6rem;
+  font-weight: 400;
+
+  &.active {
+    color: var(--tertiary);
+    font-weight: 700;
+  }
 }
