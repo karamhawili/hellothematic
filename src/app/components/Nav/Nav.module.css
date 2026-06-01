@@ -68,3 +68,24 @@
     font-weight: 700;
   }
 }
+
+.profileMenu {
+  width: 4.2rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid var(--tertiary);
+  background-color: var(--primary);
+}
+
+.notifications {
+  color: white;
+  opacity: 0.75;
+
+  span {
+    font-size: 2.8rem;
+  }
+
+  &:hover {
+    opacity: 1;
+  }
+}

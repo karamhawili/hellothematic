@@ -44,7 +44,12 @@ export default function Nav() {
             </Link>
           );
         })}
-        <div className={styles.profileMenu}></div>
+        <div className={styles.notifications}>
+          <span className="material-symbols-outlined">notifications</span>
+        </div>
+        <div className={styles.profileMenu}>
+          <img src="" alt="" />
+        </div>
       </div>
     </nav>
   );
